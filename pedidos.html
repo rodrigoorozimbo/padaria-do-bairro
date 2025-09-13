@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+</head>
+
+<body>
+    <header> 
+        <a href="./index.html"> <h3> Início </h3></a>
+
+    </header> 
+        <main>
+        <form>
+
+            <legend>
+                <h3> Pedidos Especiais </h3>
+            </legend>
+
+            <!-- Seção 1 - Dados do Cliente:-->
+            <section>
+                <fieldset>
+                    <h4> Dados do Cliente:</h4>
+                    <label> Nome Completo: <input type="text" placeholder="digite o seu nome" required> </label> <br>
+                    <label> Telefone: <input type="text" placeholder="somente números" required> </label> <br>
+                    <label> Email: <input type="email" placeholder="seu@email" required> </label>
+                </fieldset>
+            </section> <br>
+
+            <!-- Seção 2 - Detalhes do Pedido:-->
+            <section>
+                <fieldset>
+                    <h4> Detalhes do Pedido:</h4>
+                    <label> Bolo <input type="radio" name="pedido"> </label>
+                    <label> Torta <input type="radio" name="pedido"> </label>
+                    <label> Salgados <input type="radio" name="pedido"> </label> <br>
+                    <label> Sabor:
+                        <select name="sabor">
+                            <option value=""> Chocolate </option>
+                            <option value=""> Morango </option>
+                            <option value=""> Baunilha </option>
+                        </select> <br>
+                    </label>
+
+                    Tamanho:
+
+                    <label> Pequeno <input type="radio" name="tamanho"> </label>
+                    <label> Médio <input type="radio" name="tamanho"> </label>
+                    <label> Grande <input type="radio" name="tamanho"> </label> <br>
+                    <!-- atrib name sendo igual para todos, fará com que só uma opção possa ser marcada -->
+                     <!-- se eu não deixar name ou com names diferentes, mais de uma radio poderá ser marcada -->
+               
+                    <label> Data de Entrega: <input type="date" required> </label>
+                    </label>
+                </fieldset>
+
+            </section> <br>
+
+            <!-- Seção 3 - Informações Adicionais: -->
+            <section>
+                <fieldset>
+                    <h4>Informações Adicionais: </h4>
+                    <label> Observações especiais: <textarea> </textarea> </label> <br>
+                    <label> Orçamento máximo <input type="number" >  </label>
+
+                </fieldset>
+            </section> <br>
+
+            <button type="submit"> Enviar </button>
+
+
+
+
+        </form>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+/* seletor  {dentro das chaves usaremos propriedade:valor} tag */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* trouxe uma font atráves do link */
+
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* aplicando a font 
+tipo da font: "poppins"
+a fonte sans-serif é a font back-up que o próprpi site do google sugere por ser o mais próximo da font que eu escolhi,
+pois caso o site do google caia, a font padrão do meu site que é poppins, não terá uma mudança dão drástica, ficará "sans-serif".
+*/
+
+  /* background-color: rgb(214, 182, 139); */
+
+}
+  .titulo {
+    color: chocolate;
+    font-family: "Montserrat", sans-serif;
+    padding: 20px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header ul {
+    list-style: none;
+    /* display:flex é a propriedade que coloca os itens  filho um ao lado do outro */
+    display: flex;
+    /* justify-content alinha no eixo da largura */
+    /* jutstify-content: space-around coloca espaço em volta dos filhos*/
+    /* jutstify-content: space-between deixa espaçado entre os filhos, ótimo para quando tem muitos elementos */
+    justify-content: space-between;
+    width: 80vw;
+    /* align-items ajusta no eixo da altura, precisa ter height, sem height a align-items não funciona  */
+    align-items: center;
+    padding: 20px;
+    border: white;
+}
+
+  .logo {
+    width: 18vw;
+    text-align: center;
+  }
+
+  
+  .cabecalho {
+    background-color: rgb(251, 197, 166);
+    padding: 20px;
+    list-style: none;
+    display: flex;
+    /* coloque um ao lado do outro */
+    flex-direction: column;
+    /* coloque os itens que estavam um ao lado do outro em coluna | um abaixo do outro
+    OBS: essa propriedade muda a direção, então, o justify-content que era pra largura vai ser para altura
+    e align-items que é da altura vai ser para a largura. Tudo por conta do flex-direction. */
+    text-align: center;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.head-menu{
+  background-color:rgb(252, 179, 136);
+  border-radius: 10px;
+}
+
+a{
+  text-decoration: none;
+}
+ .header-menu{
+  background-color: rgb(233, 187, 37);
+  width: 100vw;
+  text-align: center;
+ }
+
+button{
+    background-color: rgb(255, 211, 101);
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 0;
+    border-radius: 10px;
+    /* border-radius botão deixa o botão arredondado */
+}
+
+button:hover{
+   background-color: rgb(255, 140, 0);
+}
+
+a:hover{
+     background-color: rgb(255, 140, 0);
+}
+
+
+@media (max-width: 768px) {
+  body {
+    background-color: burlywood;
+    font-size: 16px;
+  }
+}
+
+/* Para telas menores que 480px (celulares pequenos) */
+@media (max-width: 480px) {
+  body {
+    background-color: lightcoral;
+    font-size: 14px;
+  }
+}
+
+@media print {
+  body {
+    color: black;
+    background: white;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+
+

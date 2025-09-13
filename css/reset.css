@@ -1,0 +1,14 @@
+/* seletor é usado para selecionar alguma coisa. o seletor * (asterísco) é global */
+* {
+    /* propriedade:valor; */
+    margin:0;
+    /* estamos zerando toda a margem do site */
+    padding:0;
+    /* padding é o espaçamento interno da tag */
+    box-sizing: border-box;
+    /* calcula de forma inteligente o estilo, exemplo border, padding etc tem tamanhos de pixels diferentes, com
+    o border-box ele calcula de uma forma que tudo fique  */
+    /* a página reset só precisa dessas propriedades (margin, padding,box-sizing), não precisa de mais do que isso */
+    /* pr */
+
+}
